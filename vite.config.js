@@ -3,7 +3,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  base: '/PDF-TXT-AI-',
+  base: '/PDF-TXT-AI/',
 
   plugins: [react()],
 
@@ -14,6 +14,7 @@ export default defineConfig({
   build: {
     target: 'esnext',
     chunkSizeWarningLimit: 1500,
+
     rollupOptions: {
       output: {
         manualChunks: {
