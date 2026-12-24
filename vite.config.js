@@ -1,11 +1,17 @@
+
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
+  // Replace YOUR-REPOSITORY with your GitHub repository name
+  base: '/YOUR-REPOSITORY/',
+
   plugins: [react()],
+
   worker: {
     format: 'es',
   },
+
   build: {
     target: 'esnext',
     chunkSizeWarningLimit: 1500,
@@ -19,6 +25,7 @@ export default defineConfig({
       },
     },
   },
+
   optimizeDeps: {
     include: ['pdfjs-dist', 'tesseract.js', 'jszip'],
   },
