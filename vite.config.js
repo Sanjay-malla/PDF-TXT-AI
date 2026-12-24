@@ -3,8 +3,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  // Replace YOUR-REPOSITORY with your GitHub repository name
-  base: '/YOUR-REPOSITORY/',
+  base: '/PDF-TXT-AI-',
 
   plugins: [react()],
 
